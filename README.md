@@ -10,10 +10,10 @@ and dataset with a one-line description, so a reader can find them from GitHub.
 
 | where | what |
 |---|---|
-| [BH-Language-AI](https://huggingface.co/BH-Language-AI) | 33 models, 42 datasets: the Bosnian LLM, agent, vision and speech line |
+| [BH-Language-AI](https://huggingface.co/BH-Language-AI) | 36 models, 52 datasets: the Bosnian LLM, agent, vision and speech line |
 | [renatoschust](https://huggingface.co/renatoschust) | the GAMA line: GGUF builds, LoRA adapters, agent datasets |
 
-## Models (33)
+## Models (36)
 
 | model | what it is |
 |---|---|
@@ -37,11 +37,13 @@ and dataset with a one-line description, so a reader can find them from GitHub.
 | [`bh-vision-1-2b`](https://huggingface.co/BH-Language-AI/bh-vision-1-2b) | 👁️ BH-Vision-1-2B — lagana klasa (eksperimentalni adapter v3) |
 | [`bh-vision-1-4b`](https://huggingface.co/BH-Language-AI/bh-vision-1-4b) | BH-Vision-1-4B — bosanski vizuelni AI, klasa 4B |
 | [`bh-vision-1-8b`](https://huggingface.co/BH-Language-AI/bh-vision-1-8b) | BH-Vision-1-8B — bosanski vizuelni AI, klasa 8B |
+| [`bh-vision-2-27b-cua`](https://huggingface.co/BH-Language-AI/bh-vision-2-27b-cua) | BH-Vision-2-27B-CUA |
+| [`bh-vision-2-27b-cura`](https://huggingface.co/BH-Language-AI/bh-vision-2-27b-cura) | BH-Vision-2-27B-CURA |
 | [`bh-vision-2-8b-cura`](https://huggingface.co/BH-Language-AI/bh-vision-2-8b-cura) | BH-Vision-2-8B-CURA |
 | [`bs-qwen35-9b-agent-nonthink-v08`](https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08) | LUMI-9B v08 (GAMA) — LoRA adapter |
 | [`bs-qwen35-9b-agent-nonthink-v08-gguf`](https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-gguf) | LUMI-9B v08 — GGUF (bf16) |
 | [`bs-qwen35-9b-agent-nonthink-v08-merged`](https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-merged) | LUMI-9B v08 — merged (bf16, full weights) |
-| [`gama-cascade-sspro`](https://huggingface.co/BH-Language-AI/gama-cascade-sspro) | GAMA‑Cascade — ScreenSpot‑Pro |
+| [`gama-cascade-sspro`](https://huggingface.co/BH-Language-AI/gama-cascade-sspro) | ScreenSpot-Pro — naši rezultati, sve izmjereno |
 | [`lumi-vl-27b-cua`](https://huggingface.co/BH-Language-AI/lumi-vl-27b-cua) | LUMI-VL-27B-CUA — GUI grounding (Qwen3.5-27B + LoRA) |
 | [`lumi-vl-8b-cua`](https://huggingface.co/BH-Language-AI/lumi-vl-8b-cua) | LUMI-VL-8B-CUA — GUI grounding (Qwen3.5-9B + LoRA, Stage-2) |
 | [`lumi-vl-8b-cua-4mp-gentle`](https://huggingface.co/BH-Language-AI/lumi-vl-8b-cua-4mp-gentle) | Stage-6 — blagi nastavak (4 MP, 150 koraka, lr 3e-6) |
@@ -50,11 +52,21 @@ and dataset with a one-line description, so a reader can find them from GitHub.
 | [`lumi-vl-8b-cua-dpo`](https://huggingface.co/BH-Language-AI/lumi-vl-8b-cua-dpo) | DPO — 274 hard-case para (chosen=GT, rejected=modelov promašaj) |
 | [`lumi-vl-8b-cua-merged`](https://huggingface.co/BH-Language-AI/lumi-vl-8b-cua-merged) | LUMI-VL-8B-CUA (Stage-2, full merged) |
 | [`lumi-vl-8b-cua-stage3-4mp`](https://huggingface.co/BH-Language-AI/lumi-vl-8b-cua-stage3-4mp) | ⚠️ EKSPERIMENTALNO — ne preporučuje se za produkciju |
+| [`sspro-repro-baselines`](https://huggingface.co/BH-Language-AI/sspro-repro-baselines) | ScreenSpot-Pro — reprodukcije (naše mjerenje) |
 
-## Datasets (42)
+## Datasets (52)
 
 | dataset | what it is |
 |---|---|
+| [`bh-classify-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-classify-pilot-v01) | bh-classify-pilot-v01 |
+| [`bh-common-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-common-pilot-v01) | bh-common-pilot-v01 |
+| [`bh-conversation-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-conversation-pilot-v01) | bh-conversation-pilot-v01 |
+| [`bh-guard-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-guard-pilot-v01) | bh-guard-pilot-v01 |
+| [`bh-instruct-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-instruct-pilot-v01) | bh-instruct-pilot-v01 |
+| [`bh-parallel-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-parallel-pilot-v01) | bh-parallel-pilot-v01 |
+| [`bh-questions-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-questions-pilot-v01) | bh-questions-pilot-v01 |
+| [`bh-reasoning-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-reasoning-pilot-v01) | bh-reasoning-pilot-v01 |
+| [`bh-terminology-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-terminology-pilot-v01) | bh-terminology-pilot-v01 |
 | [`bs-agent-coding-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-agent-coding-v01) | bs-agent-coding-v01 |
 | [`bs-agent-confirmation-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-agent-confirmation-v01) | agentmujo-confirmation (v0.1.0) |
 | [`bs-agent-dpo-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-agent-dpo-v01) | bs-agent-dpo-v01 |
@@ -87,6 +99,7 @@ and dataset with a one-line description, so a reader can find them from GitHub.
 | [`bs-decision-train-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-decision-train-v01) | bs-decision-train-v01 |
 | [`bs-lang-core-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-lang-core-v01) | agentmujo-bosnian-core (v0.1.0 — 1118 uzoraka) |
 | [`bs-lang-instructions-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-lang-instructions-v01) | bs-lang-instructions-v01 |
+| [`bs-lang-mt-enbs-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-lang-mt-enbs-v01) | bs-lang-mt-enbs-v01 |
 | [`bs-llm-2b-mix-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-llm-2b-mix-v01) | bs-llm-2b-mix-v01 — CPT+SFT miks za BH-LLM-Basic 2B |
 | [`bs-vision-bhas-bulk-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-vision-bhas-bulk-v01) | bs-vision-bhas-bulk-v01 — bhas saopcenja prevedena u trening QA |
 | [`bs-vision-bhas-train-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-vision-bhas-train-v01) | bs-vision-bhas-train-v01 — rucno pisani QA za trening (bhas 07-08/2026) |
