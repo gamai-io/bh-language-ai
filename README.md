@@ -10,10 +10,10 @@ and dataset with a one-line description, so a reader can find them from GitHub.
 
 | where | what |
 |---|---|
-| [BH-Language-AI](https://huggingface.co/BH-Language-AI) | 36 models, 52 datasets: the Bosnian LLM, agent, vision and speech line |
+| [BH-Language-AI](https://huggingface.co/BH-Language-AI) | 37 models, 52 datasets: the Bosnian LLM, agent, vision and speech line |
 | [renatoschust](https://huggingface.co/renatoschust) | the GAMA line: GGUF builds, LoRA adapters, agent datasets |
 
-## Models (36)
+## Models (37)
 
 | model | what it is |
 |---|---|
@@ -43,6 +43,7 @@ and dataset with a one-line description, so a reader can find them from GitHub.
 | [`bs-qwen35-9b-agent-nonthink-v08`](https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08) | LUMI-9B v08 (GAMA) — LoRA adapter |
 | [`bs-qwen35-9b-agent-nonthink-v08-gguf`](https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-gguf) | LUMI-9B v08 — GGUF (bf16) |
 | [`bs-qwen35-9b-agent-nonthink-v08-merged`](https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-merged) | LUMI-9B v08 — merged (bf16, full weights) |
+| [`bs-qwen35-9b-mt-v01`](https://huggingface.co/BH-Language-AI/bs-qwen35-9b-mt-v01) | BS-QWEN35-9B-MT-v01 — bosanski↔engleski prijevod (LoRA) |
 | [`gama-cascade-sspro`](https://huggingface.co/BH-Language-AI/gama-cascade-sspro) | ScreenSpot-Pro — naši rezultati, sve izmjereno |
 | [`lumi-vl-27b-cua`](https://huggingface.co/BH-Language-AI/lumi-vl-27b-cua) | LUMI-VL-27B-CUA — GUI grounding (Qwen3.5-27B + LoRA) |
 | [`lumi-vl-8b-cua`](https://huggingface.co/BH-Language-AI/lumi-vl-8b-cua) | LUMI-VL-8B-CUA — GUI grounding (Qwen3.5-9B + LoRA, Stage-2) |
