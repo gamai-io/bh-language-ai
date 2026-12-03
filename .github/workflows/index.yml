@@ -1,5 +1,12 @@
 name: index
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  schedule:
+    # the Hugging Face organisation changes without a commit here, so a push-only check goes stale
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
 jobs:
   fresh:
     runs-on: ubuntu-latest
