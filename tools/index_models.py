@@ -57,10 +57,19 @@ def collect() -> dict:
 
 def render(index: dict) -> str:
     lines = ["# BH-Language-AI — the model and dataset index, on GitHub", "",
+             "[![models](https://img.shields.io/badge/models-%MODELS%-blue)](https://huggingface.co/BH-Language-AI) "
+             "[![datasets](https://img.shields.io/badge/datasets-%DATASETS%-blue)](https://huggingface.co/BH-Language-AI) "
+             "[![benchmark](https://img.shields.io/badge/BosnianBench-v3.0-2ea44f)]"
+             "(https://huggingface.co/datasets/BH-Language-AI/bosnianbench) "
+             "[![ScreenSpot--Pro](https://img.shields.io/badge/ScreenSpot--Pro-85.71%25-8957e5)]"
+             "(https://gui-agent.github.io/grounding-leaderboard)".replace("%MODELS%", str(len(index["models"])))
+             .replace("%DATASETS%", str(len(index["datasets"]))),
+             "",
              "The Bosnian language work is published on Hugging Face, not here: weights do not belong in a git",
              "repository and a pointer that rots is worse than none. This repository is the **index**: every model",
              "and dataset with a one-line description, so a reader can find them from GitHub.", "",
-             "*Generated from the Hugging Face API; `tools/index_models.py` regenerates it.*", "",
+             "*Generated from the Hugging Face API; `tools/index_models.py` regenerates it.* "
+             "The counts below are what a stranger sees without a token (private drafts are not listed).", "",
              "## Organisations and accounts", "", "| where | what |", "|---|---|",
              "| [BH-Language-AI](https://huggingface.co/BH-Language-AI) | %d models, %d datasets: the Bosnian LLM, "
              "agent, vision and speech line |" % (len(index["models"]), len(index["datasets"])),
@@ -74,13 +83,29 @@ def render(index: dict) -> str:
     for row in index["datasets"]:
         lines.append("| [`%s`](https://huggingface.co/datasets/BH-Language-AI/%s) | %s |"
                      % (row["name"], row["name"], row["title"] or "—"))
-    lines += ["", "## What these are not", "",
+    lines += ["", "## Measured, with a source", "",
+              "Most cards describe training. These numbers are measured, and each one has a file behind it:", "",
+              "| what | number | source |", "|---|---|---|",
+              "| BosnianBench v3.0 — our benchmark, 2,704 public + 250 sealed items | `bs-sft-375m-v4` "
+              "**47.18** overall (tool 43.3, classification 89.6, ijekavica 74.8, topic 77.0, diacritics 34.1; "
+              "reading 0.44 — small-model weakness, reported) | "
+              "[dataset](https://huggingface.co/datasets/BH-Language-AI/bosnianbench) · "
+              "[paper](https://gamai.io/bosnianbench_methodology.pdf) |",
+              "| ScreenSpot-Pro, all 1,581 items | cascade **85.71 %** (1,355/1,581), listed on the official "
+              "leaderboard as `GAMA-Cascade` | [leaderboard](https://gui-agent.github.io/grounding-leaderboard) · "
+              "[gamai-io/cua](https://github.com/gamai-io/cua) |",
+              "| ScreenSpot-Pro, 27B LoRA rerun | **70.78 %** (1,119/1,581), per-item file in the repo | "
+              "[prediction file](https://github.com/gamai-io/cua/blob/main/predictions/sspro_27b_nf4_greedy512_2026-12-05.jsonl) |",
+              "| ScreenSpot-Pro, 8B single model | **36.12 %** (64.81 % on parsed outputs; 44.3 % of generations "
+              "are not parsable) — an earlier 70.8 % is **withdrawn**, it was not reproduced | "
+              "[correction](https://gamai.io/benchmarks.html) |",
+              "", "## What these are not", "",
               "- Not a benchmark result: the cards report training, not measured quality. The measured work lives in",
               "  [`agentmujo-training`](https://github.com/gamai-io/agentmujo-training) and",
               "  [`agent-authz-bench`](https://github.com/gamai-io/agent-authz-bench).",
-              "- Not independently evaluated: the Bosnian evaluation set (BCS, 90 items) was written by the guard's",
-              "  author and is labelled a development set in",
-              "  [`gamai-guard/docs/BCS_EVAL.md`](https://github.com/gamai-io/gamai-guard/blob/main/docs/BCS_EVAL.md).",
+              "- Not independently evaluated by third parties: the numbers above are our own runs, which is why every",
+              "  one ships per-item predictions and a scorer. The older BCS set (90 items, guard author) is still a",
+              "  development set: [`gamai-guard/docs/BCS_EVAL.md`](https://github.com/gamai-io/gamai-guard/blob/main/docs/BCS_EVAL.md).",
               "- Not a service: weights are published; no hosted endpoint, no SLA.", "",
               "## Licence", "",
               "Per card. Most are Apache-2.0 or the base model's licence carried through; the `bh-*` fine-tunes "
