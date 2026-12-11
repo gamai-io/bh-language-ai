@@ -75,7 +75,7 @@ and dataset with a one-line description, so a reader can find them from GitHub.
 | [`bh-questions-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-questions-pilot-v01) | bh-questions-pilot-v01 |
 | [`bh-reasoning-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-reasoning-pilot-v01) | bh-reasoning-pilot-v01 |
 | [`bh-terminology-pilot-v01`](https://huggingface.co/datasets/BH-Language-AI/bh-terminology-pilot-v01) | bh-terminology-pilot-v01 |
-| [`bosnianbench`](https://huggingface.co/datasets/BH-Language-AI/bosnianbench) | Bosnian LLM Evaluation — **BosnianBench v3.0** |
+| [`bosnianbench`](https://huggingface.co/datasets/BH-Language-AI/bosnianbench) | Bosnian LLM Evaluation — **BosnianBench v3.0** (not the bs→en translation metric of the same name) |
 | [`bs-agent-coding-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-agent-coding-v01) | bs-agent-coding-v01 |
 | [`bs-agent-confirmation-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-agent-confirmation-v01) | agentmujo-confirmation (v0.1.0) |
 | [`bs-agent-dpo-v01`](https://huggingface.co/datasets/BH-Language-AI/bs-agent-dpo-v01) | bs-agent-dpo-v01 |
@@ -126,7 +126,7 @@ Most cards describe training. These numbers are measured, and each one has a fil
 
 | what | number | source |
 |---|---|---|
-| BosnianBench v3.0 — our benchmark, 2,704 public + 250 sealed items | `bs-sft-375m-v4` **47.18** overall (tool 43.3, classification 89.6, ijekavica 74.8, topic 77.0, diacritics 34.1; reading 0.44 — small-model weakness, reported) | [dataset](https://huggingface.co/datasets/BH-Language-AI/bosnianbench) · [paper](https://gamai.io/bosnianbench_methodology.pdf) |
+| BosnianBench v3.0 — our benchmark, 2,704 public + 250 sealed items | `bs-sft-375m-v4` **47.18** overall (tool 43.3, classification 89.6, ijekavica 74.8, topic 77.0, diacritics 34.1; `reading` v3.0 is **withdrawn for scoring** — items corrupt, models below the 2.00% trivial baseline; v3.1 pending) | [dataset](https://huggingface.co/datasets/BH-Language-AI/bosnianbench) · [paper](https://gamai.io/bosnianbench_methodology.pdf) |
 | ScreenSpot-Pro, all 1,581 items | cascade **85.71 %** (1,355/1,581), listed on the official leaderboard as `GAMA-Cascade` | [leaderboard](https://gui-agent.github.io/grounding-leaderboard) · [gamai-io/cua](https://github.com/gamai-io/cua) |
 | ScreenSpot-Pro, 27B LoRA rerun | **70.78 %** (1,119/1,581), per-item file in the repo | [prediction file](https://github.com/gamai-io/cua/blob/main/predictions/sspro_27b_nf4_greedy512_2026-12-05.jsonl) |
 | ScreenSpot-Pro, 8B single model | **36.12 %** (64.81 % on parsed outputs; 44.3 % of generations are not parsable) — an earlier 70.8 % is **withdrawn**, it was not reproduced | [correction](https://gamai.io/benchmarks.html) |
